@@ -20,7 +20,7 @@ export function Hero() {
             <img
               src="/cluber.png"
               alt="Clubber - Todo tu boliche en un solo sistema"
-              className="w-full p-10 max-w-[640px]"
+              className="w-full p-10 max-w-[920px]"
             />
 
             <div className="max-w-[720px]">

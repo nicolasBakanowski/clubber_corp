@@ -43,6 +43,7 @@ html {
 
 .section-1 {
   min-height: 100vh;
+  background-color: #000000;
   background-image: url("/section1.png");
   background-size: cover;
   background-position: center;
@@ -58,9 +59,8 @@ html {
   inset: 0;
   background: radial-gradient(
     circle at center,
-    rgba(0, 0, 0, 0.4) 0,
-    rgba(0, 0, 0, 0.4) 30%,
-    rgba(0, 0, 0, 0.9) 60%
+    rgba(0, 0, 0, 0.75) 0%,
+    rgba(0, 0, 0, 0.97) 75%
   );
 }
 
