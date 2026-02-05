@@ -8,19 +8,19 @@ export function Hero() {
   };
 
   return (
-    <section className="relative flex min-h-screen items-center justify-center bg-[url('/hero.png')] bg-cover bg-center pt-24 px-4 md:px-8">
+    <section className="relative flex min-h-screen items-center justify-center bg-[url('/hero.png')] bg-cover bg-center pt-16 px-4 md:px-8">
       <div
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(0,0,0,0.75)_0%,rgba(0,0,0,0.97)_75%)]"
       />
 
-      <div className="relative z-10 flex w-full max-w-5xl flex-col items-center gap-7 py-6 text-left text-white md:items-stretch">
+      <div className="relative z-10 flex w-full max-w-5xl flex-col items-center gap-7 text-left text-white md:items-stretch">
         <div className="flex w-full flex-col items-center gap-8 md:flex-row md:justify-between">
           <div className="flex flex-1 flex-col gap-5">
             <img
               src="/cluber.png"
               alt="Clubber - Todo tu boliche en un solo sistema"
-              className="w-full max-w-[640px]"
+              className="w-full p-10 max-w-[640px]"
             />
 
             <div className="max-w-[720px]">
